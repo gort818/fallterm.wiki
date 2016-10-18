@@ -1,1 +1,1 @@
-![fallterm](http://imgur.com/1vRUvx4)Welcome to the fallterm wiki!
+![fallterm](http://i.imgur.com/1vRUvx4.png)Welcome to the fallterm wiki!
